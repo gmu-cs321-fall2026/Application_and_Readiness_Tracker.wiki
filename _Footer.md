@@ -1,7 +1,7 @@
 Section are to the right!
 
 * Mason Career Launch Purpose
-  * Description of why CS321 is creating this app
+  * Description of why CS321 is creating this project
 
 * Subsystem 2 Overview
   * Core Responsibilities 
