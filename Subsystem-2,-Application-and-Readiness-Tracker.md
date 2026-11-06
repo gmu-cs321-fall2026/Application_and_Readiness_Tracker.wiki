@@ -1,6 +1,6 @@
 Welcome to the Application_and_Readiness_Tracker wiki!
 
-This subsystem tracks the applications each student has submitted, and the status of each application; whether they have been moved to the next stage or not.
+This subsystem tracks the applications each student has submitted, and the status of each application; whether they have been moved to the next stage or not. An interview tracker and Readiness checklist are provided for the student to use and edit as they please to keep up with interview preparation. A dashboard view and Calendar view are also provided for the application statuses and deadlines to be easily viewable.
 
 ## Overview of core responsibilities:
 
