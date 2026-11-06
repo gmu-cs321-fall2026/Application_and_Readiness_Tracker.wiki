@@ -1,9 +1,8 @@
 ### Navigation
 
-**[Home](Home)**
+### Navigation
 
-**Getting Started**
-- [Local Setup](01-getting-started/01-Local-Setup)
-
-**Architecture**
-- [System Overview](02-architecture/01-System-Overview)
+- [Home](Home)
+- [Purpose - Mason Career Launch](Mason-Career-Launch)
+- [Subsystem 2 — Application & Readiness Tracker](Subsystem-2,-Application-and-Readiness-Tracker)
+- [Git Setup & Running the App](Git-setup-and-running-the-Application-Tracker)
