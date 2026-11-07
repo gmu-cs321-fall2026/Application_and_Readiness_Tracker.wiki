@@ -13,5 +13,5 @@ To create an intuitive and seamless experience for students applying for jobs/in
 - Sam Ledezma (sledezm@gmu.edu)
 
 # Pages
-- [Git Setup & Running the App](Git-setup-and-running-the-Application-Tracker)
 - [Subsystem 2 — Application & Readiness Tracker](Subsystem-2,-Application-and-Readiness-Tracker)
+- [Git Setup & Running the App](Git-setup-and-running-the-Application-Tracker)
