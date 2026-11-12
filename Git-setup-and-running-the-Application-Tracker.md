@@ -48,7 +48,7 @@ app/main/resources/static/[feature]/ file.html
 ex. 
 
 ```
-cd app/main/resources/static/calendar/calendar_view.html
+app/main/resources/static/calendar/calendar_view.html
 ```
 
 Right click anywhere in the file and search for "Open With Live Server" and click it. This will redirect you to a web page showing the Application and Readiness Tracker.
