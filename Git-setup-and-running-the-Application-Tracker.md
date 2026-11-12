@@ -1,9 +1,10 @@
-## *** Note that the dashboard is currently under development, so the application runs through a console menu.
+## *** This application can be run via a console menu or by running using Local Server through VScode.
 
 Pre-reqs:
 
 * Java 17 or newer installed
 * Git
+* Live Server (if going to run the web app)
 * Docker (optional)
 
 # Git setup
@@ -25,7 +26,7 @@ git checkout main
 git pull origin main
 ```
 
-# Run Locally
+# Run Locally via console menu
 
 Make sure Java 17 or newer is installed.
 
@@ -37,6 +38,20 @@ javac -d out app/applicationtracker/*.java
 java -cp out Main
 ```
 ## Running Tests
+
+# Run via Live Server
+
+Navigate to an html file; either dashboard, checklist, or calendar.
+
+``
+app/main/resources/static/[feature]/ file.html
+``
+ex. 
+``
+cd app/main/resources/static/calendar/calendar_view.html
+``
+
+Right click anywhere in the file and search for "Open With Live Server" and click it. This will redirect you to a web page showing the Application and Readiness Tracker.
 
 ### 1. compile 
 
