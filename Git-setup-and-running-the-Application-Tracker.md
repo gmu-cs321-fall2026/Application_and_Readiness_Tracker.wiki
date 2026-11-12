@@ -40,7 +40,7 @@ java -cp out Main
 
 # Run via Live Server
 
-Navigate to an html file; either dashboard, checklist, or calendar.
+Navigate to an html file; either application tracker, dashboard, checklist, or calendar.
 
 ```
 app/main/resources/static/[feature]/ file.html
